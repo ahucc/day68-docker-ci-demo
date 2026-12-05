@@ -1,0 +1,5 @@
+node_modules
+.git
+.github/workflows
+artifacts
+npm-debug.log
